@@ -48,3 +48,15 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+
+## Project structure 
+
+/app: The page collection for the application.
+/app/auth: The page collection for authentication module, such as login, register
+
+/context: The context module for shared state management.
+/constants: The constant collection for application, such as css styles. 
+/data: The dummy data for testing purpose.
+
+
